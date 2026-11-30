@@ -15,6 +15,8 @@ from lendup_reputation.config.settings import Settings
 from lendup_reputation.infrastructure.messaging.contracts import PrestamoFinalizadoV1
 
 
+import utils.transport
+import utils.session
 class LoanEventProcessor(Protocol):
     def process(self, event: PrestamoFinalizadoV1) -> bool: ...
 
