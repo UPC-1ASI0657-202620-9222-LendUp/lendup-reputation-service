@@ -16,7 +16,7 @@ def production_settings(**overrides: object) -> Settings:
         "cors_origins": ["https://app.lendup.example"],
     }
     values.update(overrides)
-    return Settings(**values)
+    return Settings(_env_file=None, **values)
 
 
 def test_production_disables_docs_and_proxy_headers_by_default() -> None:
