@@ -22,6 +22,8 @@ from lendup_reputation.interfaces.api.errors import register_error_handlers
 from lendup_reputation.interfaces.api.router import router
 
 
+import utils.transport
+import utils.session
 def create_app(settings: Settings | None = None) -> FastAPI:
     config = settings or get_settings()
     configure_logging(config.log_level)
